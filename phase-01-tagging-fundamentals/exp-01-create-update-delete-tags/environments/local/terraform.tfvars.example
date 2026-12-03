@@ -1,0 +1,6 @@
+bucket_name = <bucket-name>
+tags = {
+  Experiment = <experiment-name>
+#   Owner      = <owner-1>
+  Owner      = <owner-2>
+}

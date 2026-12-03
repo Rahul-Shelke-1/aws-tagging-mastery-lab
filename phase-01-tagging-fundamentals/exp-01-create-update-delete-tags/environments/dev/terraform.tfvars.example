@@ -1,0 +1,6 @@
+bucket_name = "exp-01-tag-lifecycle-demo"
+tags = {
+  Experiment = "exp-01-create-update-delete-tags"
+#   Owner      = "data-team"
+  Owner      = "ml-platform"
+}
