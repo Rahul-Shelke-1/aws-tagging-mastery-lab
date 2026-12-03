@@ -1,0 +1,8 @@
+aws_region = <aws-region-name>
+environment = <environment-of-project>
+project_name = <name-of-project>
+managed_by = <manage-by>
+bucket_name = <name-of-bucket>
+tags = {
+    <key> = <value>
+}
